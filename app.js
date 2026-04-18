@@ -21,7 +21,7 @@ function agregarTransaccion() {
   const descripcion = document.getElementById("descripcion").value;
   const monto = parseFloat(document.getElementById("monto").value);
 
-  if (descripcion === "" || isNaN(monto)) {
+  if (descripcion === "" || isNaN(monto) || monto <= 0) {
     alert("Datos inválidos");
     return;
   }
